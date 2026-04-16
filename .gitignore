@@ -1,0 +1,53 @@
+# ── Run artefacts ──────────────────────────────────────
+# AlphaFold3 / AlphaPulldown output (large)
+af_output/
+af_input/
+features/
+results/
+results_gpu*/
+all_cif/
+
+# Intermediate FASTA / CIF / PDB
+fastas/
+jsons/
+pdb/
+cif/
+rawfasta/
+preys/
+preysdomains/
+bait/
+fasta/
+fasta_tm_selected/
+chainsaw_outputs/
+
+# Merged outputs
+preys_all.fasta
+All_GPU_merged.csv
+feature_check_report.txt
+protein_list*.txt
+
+# Logs
+*.log
+logs_*.txt
+
+# Excel outputs (keep only example_ids.xlsx)
+tm_ranges_for_pulldown.xlsx
+no_tm_found.xlsx
+api_failed.xlsx
+tm_success.xlsx
+no_tm.csv
+tm_success.csv
+
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# ── OS / IDE ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
