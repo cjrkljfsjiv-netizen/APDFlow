@@ -85,6 +85,8 @@ Every script is runnable standalone with `-h/--help` showing its CLI.
 ## Quick start
 
 ```bash
+git clone https://github.com/cjrkljfsjiv-netizen/APDFlow.git
+cd APDFlow
 pip install -r requirements.txt
 
 # Phase 1 (shared): download FASTAs for your CoIP hit list
